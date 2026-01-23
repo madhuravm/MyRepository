@@ -1,3 +1,1 @@
-"Create README.md!" 
-"Modifying README.md file" 
-Conflicting update from Student A
+conflicting done by student A
