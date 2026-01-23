@@ -1,1 +1,1 @@
-Conflicting update from Student B
+Creating a NEW README.md file
